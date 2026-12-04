@@ -1,0 +1,56 @@
+/* Roblox Studio はじめの3本 - 教材サイト */
+:root{
+  --ink:#1f2430; --ink-2:#4b5566; --line:#dfe4ec; --bg:#ffffff; --soft:#f5f7fb;
+  --accent:#2f6fed; --accent-soft:#e8efff; --warn:#fff6e5; --warn-line:#f0d9a8;
+  --ok:#1f7a55; --ok-soft:#e6f6ef;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Segoe UI","Yu Gothic UI","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;
+  line-height:1.85;font-size:17px;-webkit-text-size-adjust:100%}
+a{color:var(--accent)}
+.wrap{max-width:900px;margin:0 auto;padding:28px 20px 72px}
+.site-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;
+  border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:26px;font-size:14px;color:var(--ink-2)}
+.site-top a{text-decoration:none}
+h1{font-size:30px;line-height:1.4;margin:6px 0 4px}
+h2{font-size:21px;margin:34px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--accent-soft)}
+h3{font-size:18px;margin:22px 0 8px}
+.lead{color:var(--ink-2);margin:0 0 22px}
+.goal{background:var(--accent-soft);border-left:5px solid var(--accent);
+  padding:14px 16px;border-radius:8px;margin:0 0 26px}
+.goal strong{display:block;font-size:13px;letter-spacing:.06em;color:var(--accent);margin-bottom:4px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0 0 26px}
+.steps>li{counter-increment:s;position:relative;padding:2px 0 18px 46px;border-left:2px dashed var(--line);margin-left:16px}
+.steps>li:last-child{border-left-color:transparent;padding-bottom:0}
+.steps>li::before{content:counter(s);position:absolute;left:-17px;top:0;width:32px;height:32px;
+  border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:15px;
+  display:flex;align-items:center;justify-content:center}
+.steps b{background:linear-gradient(transparent 62%, #ffe9a8 62%);font-weight:700}
+figure{margin:26px 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#0e1014}
+figure img{display:block;width:100%;height:auto}
+figcaption{background:var(--soft);color:var(--ink-2);font-size:14px;padding:10px 14px;border-top:1px solid var(--line)}
+.tip{background:var(--warn);border:1px solid var(--warn-line);border-radius:10px;padding:14px 16px;margin:24px 0}
+.tip strong{color:#8a5a00}
+.check{background:var(--ok-soft);border-radius:10px;padding:14px 16px 16px;margin:26px 0}
+.check strong{display:block;color:var(--ok);margin-bottom:6px}
+.check ul{margin:0;padding-left:1.2em}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:44px;border-top:1px solid var(--line);padding-top:18px;font-size:15px}
+.pager a{text-decoration:none;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--soft)}
+.pager a:hover{border-color:var(--accent)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:22px 0}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--soft);text-decoration:none;color:inherit;display:block}
+.card:hover{border-color:var(--accent);background:#fff}
+.card .n{font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.card h3{margin:4px 0 6px;font-size:18px}
+.card p{margin:0;font-size:14px;color:var(--ink-2)}
+.toc{list-style:none;padding:0;margin:14px 0 0}
+.toc li{padding:9px 0;border-bottom:1px solid var(--line);display:flex;gap:10px}
+.toc li a{text-decoration:none;flex:1}
+.toc li span{color:var(--ink-2);font-size:13px;white-space:nowrap}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left}
+th{background:var(--soft)}
+code{background:var(--soft);border:1px solid var(--line);border-radius:5px;padding:1px 6px;font-size:.92em}
+footer{margin-top:56px;border-top:1px solid var(--line);padding-top:16px;color:var(--ink-2);font-size:13px}
+@media print{.site-top,.pager{display:none}body{font-size:12pt}.wrap{max-width:none}}
